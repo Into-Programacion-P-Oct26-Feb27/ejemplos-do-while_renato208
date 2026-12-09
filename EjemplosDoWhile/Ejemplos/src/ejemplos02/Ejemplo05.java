@@ -31,6 +31,11 @@ public class Ejemplo05 {
         // 8. potencia <-- 3
         System.out.println("Ingresa el exponente de la potencia:");
         potencia = entrada.nextInt();
+        
+        if (potencia >= numero){
+            numero = 4;
+            potencia = 3;
+        }
         // 9. resultado <-- 1
         resultado = 1;
 
