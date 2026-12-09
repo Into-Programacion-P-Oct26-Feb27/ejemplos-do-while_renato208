@@ -17,7 +17,7 @@ public class Ejemplo03 {
     public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
         entrada.useLocale(Locale.US);
-        String cadenaFinal = "";
+        String cadenaFinal = "Listado de Notas\n";
         double nota;
         boolean bandera = true;
         int salida;
@@ -26,7 +26,8 @@ public class Ejemplo03 {
         do {
             System.out.println("Ingrese calificaciones");
             nota = entrada.nextDouble();
-            
+            sumaNotas = sumaNotas + nota;
+            cadenaFinal = String.format("%s%.2f\n", cadenaFinal, nota);
             
             System.out.println("Ingrese (-111) si desea salir del ciclo ");
             salida = entrada.nextInt();
@@ -38,6 +39,6 @@ public class Ejemplo03 {
         } while (bandera); // (bandera==true)
         
         
-        System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
+        System.out.printf("%s\nSuma total: %.2f\n", cadenaFinal, sumaNotas);
     }
 }
