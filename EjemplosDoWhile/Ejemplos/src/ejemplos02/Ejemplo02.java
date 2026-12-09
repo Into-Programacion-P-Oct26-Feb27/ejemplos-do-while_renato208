@@ -39,6 +39,13 @@ public class Ejemplo02 {
                     || salida.equals("yes") || salida.equals("y")){
                 bandera = false;
             }
+            /*
+            Para que el ciclo pueda terminar con las expresiones "si, s, yes, y"
+            se agrego un if que valide una de las 4 opciones con ayuda del
+            "or - ||". Permitiendo que solo cuando "salida" sea equivalente a 
+            una de las 4 opciones se cambie la bandera a false y salga del ciclo
+            */
+             
             
         } while (bandera); // (bandera==true)
 
